@@ -1,0 +1,14 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entorno de pruebas
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Sistema
+.DS_Store
